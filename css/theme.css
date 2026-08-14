@@ -1,0 +1,63 @@
+/*
+  theme.css — Design tokens (colors, shadows, typography, radii).
+  Single responsibility: define CSS variables only. No layout rules here.
+  Switching themes = toggling [data-theme] on <body>, nothing else.
+*/
+
+:root {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --surface-2: #FAFBFD;
+  --border: #E3E7EE;
+  --border-strong: #CDD4E0;
+  --text-primary: #12141C;
+  --text-secondary: #5B6472;
+  --text-tertiary: #8B94A5;
+
+  --cobalt: #1E4FD8;
+  --cobalt-dark: #15379E;
+  --cobalt-soft: #EAF0FE;
+
+  --success: #12B76A;
+  --success-soft: #E8F9F0;
+  --error: #E5484D;
+  --error-soft: #FDECEC;
+  --warning: #F59E0B;
+
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 9px;
+
+  --shadow-sm: 0 1px 2px rgba(18,20,28,0.04), 0 1px 1px rgba(18,20,28,0.03);
+  --shadow-md: 0 8px 24px -8px rgba(18,20,28,0.10), 0 2px 6px -2px rgba(18,20,28,0.06);
+  --shadow-lg: 0 24px 48px -16px rgba(18,20,28,0.18);
+
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0B0D12;
+  --surface: #14161E;
+  --surface-2: #191C26;
+  --border: #262A38;
+  --border-strong: #343947;
+  --text-primary: #F2F4F8;
+  --text-secondary: #9AA2B2;
+  --text-tertiary: #6B7488;
+
+  --cobalt: #5B84F5;
+  --cobalt-dark: #4468DC;
+  --cobalt-soft: #1B2440;
+
+  --success: #34D399;
+  --success-soft: #0F2B22;
+  --error: #F87171;
+  --error-soft: #2E1618;
+  --warning: #FBBF24;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-md: 0 8px 24px -8px rgba(0,0,0,0.5), 0 2px 6px -2px rgba(0,0,0,0.4);
+  --shadow-lg: 0 24px 48px -16px rgba(0,0,0,0.6);
+}

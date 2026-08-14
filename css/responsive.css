@@ -1,0 +1,26 @@
+/*
+  responsive.css — Mobile-first breakpoint overrides.
+  Base styles in style.css already target mobile by default.
+  This file holds adjustments for larger screens and small-screen
+  exceptions for the components added in Phase 1.
+*/
+
+@media (max-width: 480px) {
+  .hero { padding: 70px 0 24px; }
+  .hero h1 { font-size: 29px; }
+
+  .input-row { flex-wrap: wrap; }
+  #urlInput { width: 100%; order: 1; padding: 8px 0 12px; }
+  .platform-chip { order: 2; }
+  .icon-btn { order: 3; }
+  .fetch-btn { order: 4; flex: 1; justify-content: center; }
+
+  .platforms-row .label { width: 100%; margin: 0 0 4px; }
+
+  .result-media { flex-direction: column; }
+  .thumb { width: 100%; height: 150px; }
+}
+
+@media (min-width: 768px) {
+  /* Reserved for further desktop refinements in later phases. */
+}
